@@ -650,7 +650,7 @@ class _Ctap2ClientBackend(_ClientBackend):
             user_verification == UserVerificationRequirement.REQUIRED
             or (
                 user_verification in (UserVerificationRequirement.PREFERRED, None)
-                and uv_supported
+                and uv_supported and uv_configured
             )
             or info.options.get("alwaysUv")
         ):

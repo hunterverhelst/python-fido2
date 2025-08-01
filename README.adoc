@@ -1,6 +1,8 @@
 == python-fido2
 image:https://github.com/Yubico/python-fido2/workflows/build/badge.svg["Github actions build", link="https://github.com/Yubico/python-fido2/actions"]
 
+This fork of the python-fido2 library implements a fix for link:https://github.com/Yubico/python-fido2/issues/162[Issue #162]. It allows 'preferred' user verification to succeed if user verification is not configured on the device.
+
 Provides library functionality for communicating with a FIDO device over USB as
 well as verifying attestation and assertion signatures.
 
